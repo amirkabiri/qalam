@@ -33,6 +33,14 @@ pnpm dev
 
 Press <kbd>?</kbd> in the app for the keyboard-shortcut cheat sheet — or browse [docs/SHORTCUTS.md](docs/SHORTCUTS.md).
 
+## Share a document snapshot
+
+1. Select **Copy link to this document** in the toolbar.
+2. Paste the link into a private window or a [separate browser profile](https://cloudbrowser.tv/browser-in-browser#browser-profiles). Check that the recipient can see the heading and the expected Markdown preview.
+3. Send the complete URL, including the `#d=` fragment. Anyone with the complete link can open the document.
+
+The link contains the Markdown as it was when you copied it. A recipient can edit their own copy. To share a revised version, select **Copy link to this document** again and send the new link.
+
 ## Links
 
 - **Docs** — [keyboard shortcuts](docs/SHORTCUTS.md)
